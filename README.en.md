@@ -24,7 +24,7 @@ Once built, the three buckets under `00-Inbox/` each have a defined exit, so the
 
 | Bucket | What you drop in | What it does |
 |---|---|---|
-| `待沉淀/` | Material you've studied but not mastered | Well-structured material is synced into `10-Areas/` verbatim, scattered material is digested into a structured note; then asks per note whether to "learn" it or "turn it into output"; both optional, marks √ after learning |
+| `待沉淀/` | Material you've studied but not mastered | Three digestion modes: 原文沉淀 (complete material copied into `10-Areas/` verbatim) / 知识沉淀 (default) / 小白沉淀 (plain language, analogies, zero prior knowledge); then asks per note whether to "learn" it or "turn it into output"; both optional, marks √ after learning |
 | `灵感/` | Ideas that pop into your head | Two exits: merge into an existing note, or become an output (invokes the knowledge-video expert to write the script); otherwise it stays pending |
 | `资源/` | Good projects and tools found online | Usability check: if you'll use it, log it into the `40-Skills/` toolbox; if not, delete; if unsure, keep and ask again next time |
 
@@ -110,7 +110,7 @@ Then follow the guided questions. To deposit and learn collected material, say:
 sync-learn my deposited knowledge
 ```
 
-It splits the items in `00-Inbox/待沉淀/`: well-structured material is synced into `10-Areas/` verbatim (body untouched, marked `status: synced`), scattered material is digested into a structured note (marked `status: digested`). After each one it asks whether you want to learn it or turn it into output; picks that you learn go through learn-anything-fast and get a √. See [`SKILL.md`](./SKILL.md) for parameters and [`examples/数据分析师示例.md`](examples/数据分析师示例.md) for a full example.
+It handles each item in `00-Inbox/待沉淀/` with one of three digestion modes: 原文沉淀 (complete material copied into `10-Areas/` verbatim, marked `status: synced`), 知识沉淀 (the default — rewritten and compressed into a fixed structure), and 小白沉淀 (plain language plus everyday analogies, assuming zero prior knowledge). After each one it asks whether you want to learn it or turn it into output; picks that you learn go through learn-anything-fast and get a √. See [`SKILL.md`](./SKILL.md) for parameters and [`examples/数据分析师示例.md`](examples/数据分析师示例.md) for a full example.
 
 ## A full example
 
