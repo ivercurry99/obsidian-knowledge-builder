@@ -116,6 +116,8 @@ It handles each item in `00-Inbox/待沉淀/` with one of three digestion modes:
 
 What a "data analyst" knowledge base built with this skill looks like — see [`examples/数据分析师示例.md`](examples/数据分析师示例.md).
 
+A real digestion run end to end (an Inbox item travelling through the flow, including how the digestion mode was chosen) — see [`examples/沉淀流程实战示例.md`](examples/沉淀流程实战示例.md).
+
 Excerpt of the tree:
 
 ```text

@@ -115,9 +115,11 @@ npx skills add ivercurry99/obsidian-knowledge-builder
 
 它把 `00-Inbox/待沉淀/` 里的资料按三种沉淀模式处理：原文沉淀（完整资料原样搬进 `10-Areas/`，正文不改，标 `status: synced`）、知识沉淀（默认，按固定结构重写压缩）和 小白沉淀（大白话 + 生活类比，假设零基础）。每篇处理完问你要不要「学习」或「做成输出」，选学习的用 learn-anything-fast 帮你学会，学完在笔记旁打 √。详细参数见 [`SKILL.md`](./SKILL.md)，完整示例见 [`examples/数据分析师示例.md`](examples/数据分析师示例.md)。
 
-## 一个完整示例
+## 完整示例
 
 「数据分析师」用本 skill 搭建出来的知识库长什么样——见 [`examples/数据分析师示例.md`](examples/数据分析师示例.md)。
+
+一次真实跑过的沉淀流程（Inbox 从入口走到终点，含三种模式的判断过程）——见 [`examples/沉淀流程实战示例.md`](examples/沉淀流程实战示例.md)。
 
 节选目录树：
 
